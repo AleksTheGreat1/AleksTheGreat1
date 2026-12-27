@@ -10,14 +10,14 @@ Python and backend engineering.
 
 ## Projects
 
-### [Scopr](https://github.com/AleksTheGreat1/scopr) — authorization
+### [Scopr](https://github.com/markovskisystems/scopr) — authorization
 Self-hosted authorization gateway for autonomous AI agents. No permanent API keys:
 agents request short-lived, scope-limited tokens for specific actions, every tool
 call is verified at runtime, and a compromised agent can be revoked instantly.
 Per-agent credentials, structured JSON audit telemetry, and a prompt-injection
 honeypot demo. 23 adversarial tests. Python · FastAPI · SQLite · JWT
 
-### [CyberGuard](https://github.com/AleksTheGreat1/CyberGuard) — detection
+### [CyberGuard](https://github.com/markovskisystems/CyberGuard) — detection
 Lightweight threat-detection prototype that parses system logs, stores events in
 SQLite for correlation, and raises SIEM-style alerts on brute-force patterns such
 as repeated failed SSH logins from one IP. Includes a live log-feed simulator and

@@ -18,11 +18,11 @@ the AI into deleting everything? Then make referee calls in Turf War.
 
 ## Projects
 
-### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (v0.3.13)
+### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (v0.3.14)
 The referee's rulebook. Per-agent credentials, scoped proof-of-possession
 tokens, resource claims with declared intent (conflicting claim →
 stop-and-ask), task contracts, done-claim verification against reality,
-signed verdict receipts, instant revocation. 51 tests.
+signed verdict receipts, instant revocation. 54 tests.
 Python · FastAPI · SQLite · JWT
 
 ### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (v0.3.2)

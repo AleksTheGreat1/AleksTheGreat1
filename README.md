@@ -1,27 +1,45 @@
 # Markovski Systems
 
-Security tooling for autonomous systems, built by
-[Aleksandar Markovski](https://www.linkedin.com/in/aleksandar-markovski-2b9ab6348) —
+**The Agent Referee — the independent referee between AI agents and the real world.**
+Built by [Aleksandar Markovski](https://www.linkedin.com/in/aleksandar-markovski-2b9ab6348) —
 Computer Science graduate (Western Sydney University), based in Sydney, Australia.
 Bridging operational enterprise data experience at PwC Australia with hands-on
 Python and backend engineering.
 
-**Authorize. Observe. Detect.**
+**Authorize. Observe. Detect. Prove.**
+
+AI agents share real systems with conflicting orders and no one checking
+their work. Markovski Systems builds the referee layer: it registers what
+each agent may do, stops agents fighting over shared systems, verifies
+"done" claims against reality, and issues a signed verdict.
+
+**[Try the demo](https://markovskisystems.github.io/)** — can you trick
+the AI into deleting everything? Then make referee calls in Turf War.
 
 ## Projects
 
-### [Scopr](https://github.com/markovskisystems/scopr) — authorization
-Self-hosted authorization gateway for autonomous AI agents. No permanent API keys:
-agents request short-lived, scope-limited tokens for specific actions, every tool
-call is verified at runtime, and a compromised agent can be revoked instantly.
-Per-agent credentials, structured JSON audit telemetry, and a prompt-injection
-honeypot demo. 23 adversarial tests. Python · FastAPI · SQLite · JWT
+### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (v0.3.13)
+The referee's rulebook. Per-agent credentials, scoped proof-of-possession
+tokens, resource claims with declared intent (conflicting claim →
+stop-and-ask), task contracts, done-claim verification against reality,
+signed verdict receipts, instant revocation. 51 tests.
+Python · FastAPI · SQLite · JWT
 
-### [CyberGuard](https://github.com/markovskisystems/CyberGuard) — detection
-Lightweight threat-detection prototype that parses system logs, stores events in
-SQLite for correlation, and raises SIEM-style alerts on brute-force patterns such
-as repeated failed SSH logins from one IP. Includes a live log-feed simulator and
-unit tests. Python · SQL · Linux scripting
+### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (v0.3.2)
+The referee's eyes. Detects scope probing, denial bursts, claim-conflict
+bursts, false "done" claims and contract abuse in agent telemetry — and
+can revoke a rogue agent automatically. 23 tests.
+Python · SQL · Linux scripting
+
+### Witnesr — evidence layer (coming in Suite v4, 2027)
+Replayable verdicts, insurance/audit packs, cross-owner neutral records.
+*Scopr authorizes. Tripwr detects. Witnesr proves.*
+
+## Validated on real data
+
+13,358 real agent edit sessions replayed (AgentLogs, CC BY 4.0):
+98.3% granted, 56 cross-owner hard stops, 176 duplicates caught.
+Adversarially tested daily — 136 attacks, 21 vulnerabilities found and fixed.
 
 ## Focus areas
 
@@ -33,3 +51,5 @@ unit tests. Python · SQL · Linux scripting
 ## Connect
 
 - LinkedIn: [linkedin.com/in/aleksandar-markovski-2b9ab6348](https://www.linkedin.com/in/aleksandar-markovski-2b9ab6348)
+- X: [@Markovskisys](https://x.com/Markovskisys)
+- GitHub org: [markovskisystems](https://github.com/markovskisystems)

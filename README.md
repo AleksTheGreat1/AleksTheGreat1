@@ -18,22 +18,22 @@ the AI into deleting everything? Then make referee calls in Turf War.
 
 ## Projects
 
-### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (Suite v4.6)
+### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (Suite v4.7)
 The referee's rulebook. Per-agent credentials, scoped proof-of-possession
 tokens, resource claims with declared intent (conflicting claim →
 stop-and-ask), task contracts, done-claim verification against reality,
 signed verdict receipts, instant revocation, rate limiting. 205 tests.
 Python · FastAPI · SQLite · JWT
 
-### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (Suite v4.6)
+### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (Suite v4.7)
 The referee's eyes. Detects scope probing, denial bursts, claim-conflict
 bursts, false "done" claims and contract abuse in agent telemetry — and
-can revoke a rogue agent automatically. Signed audit stream. 131 tests.
+can revoke a rogue agent automatically. Signed audit stream. 157 tests.
 Python · SQL · Linux scripting
 
-### [Witnesr](https://github.com/markovskisystems/witnesr) — evidence layer (Suite v4.6)
+### [Witnesr](https://github.com/markovskisystems/witnesr) — evidence layer (Suite v4.7)
 Hash-chained Ed25519-signed verdict ledger, replay, evidence packs
-verified offline with the public key only. 95 tests.
+verified offline with the public key only. 121 tests.
 *Scopr authorizes. Tripwr detects. Witnesr proves.*
 
 ## Validated on real data
@@ -41,7 +41,7 @@ verified offline with the public key only. 95 tests.
 15,406 real agent edit sessions replayed (AgentLogs, CC BY 4.0):
 98.39% granted, 62 cross-owner hard stops, 186 duplicates caught.
 Tripwr false-positive rate 0.045% on clean traffic. Verdicts
-auto-seal into Witnesr. 431 tests, adversarially tested daily.
+auto-seal into Witnesr. 483 tests, adversarially tested daily.
 
 ## Focus areas
 

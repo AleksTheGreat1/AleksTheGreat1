@@ -18,22 +18,22 @@ the AI into deleting everything? Then make referee calls in Turf War.
 
 ## Projects
 
-### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (Suite v4.1)
+### [Scopr](https://github.com/markovskisystems/scopr) — authority & claims (Suite v4.2)
 The referee's rulebook. Per-agent credentials, scoped proof-of-possession
 tokens, resource claims with declared intent (conflicting claim →
 stop-and-ask), task contracts, done-claim verification against reality,
-signed verdict receipts, instant revocation, rate limiting. 72 tests.
+signed verdict receipts, instant revocation, rate limiting. 75 tests.
 Python · FastAPI · SQLite · JWT
 
-### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (Suite v4.1)
+### [Tripwr](https://github.com/markovskisystems/tripwr) — detection & auto-revoke (Suite v4.2)
 The referee's eyes. Detects scope probing, denial bursts, claim-conflict
 bursts, false "done" claims and contract abuse in agent telemetry — and
-can revoke a rogue agent automatically. Signed audit stream. 36 tests.
+can revoke a rogue agent automatically. Signed audit stream. 41 tests.
 Python · SQL · Linux scripting
 
-### [Witnesr](https://github.com/markovskisystems/witnesr) — evidence layer (Suite v4.1)
+### [Witnesr](https://github.com/markovskisystems/witnesr) — evidence layer (Suite v4.2)
 Hash-chained Ed25519-signed verdict ledger, replay, evidence packs
-verified offline with the public key only. 19 tests.
+verified offline with the public key only. 25 tests.
 *Scopr authorizes. Tripwr detects. Witnesr proves.*
 
 ## Validated on real data

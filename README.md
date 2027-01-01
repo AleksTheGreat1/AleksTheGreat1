@@ -38,9 +38,10 @@ verified offline with the public key only. 95 tests.
 
 ## Validated on real data
 
-13,358 real agent edit sessions replayed (AgentLogs, CC BY 4.0):
-98.3% granted, 56 cross-owner hard stops, 176 duplicates caught.
-Adversarially tested daily — 136 attacks, 21 vulnerabilities found and fixed.
+15,406 real agent edit sessions replayed (AgentLogs, CC BY 4.0):
+98.39% granted, 62 cross-owner hard stops, 186 duplicates caught.
+Tripwr false-positive rate 0.045% on clean traffic. Verdicts
+auto-seal into Witnesr. 431 tests, adversarially tested daily.
 
 ## Focus areas
 
